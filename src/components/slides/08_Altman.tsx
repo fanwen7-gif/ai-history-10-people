@@ -24,10 +24,10 @@ export const AltmanSlides = [
         <div className="grid grid-cols-1 md:grid-cols-12 h-full gap-10">
           <div className="md:col-span-5 relative h-full w-full overflow-hidden">
             <img 
-              src="/images/08_altman_portrait.jpg"
+              src="/images/08_altman_portrait_new.jpg"
               alt="Sam Altman"
-              className="w-full h-full object-cover [object-position:center_15%]"  
-              referrerPolicy="no-referrer" 
+              className="w-full h-full object-cover [object-position:center_15%]"
+              referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-swiss-red/10 mix-blend-multiply" />
           </div>
@@ -59,11 +59,10 @@ export const AltmanSlides = [
         <div className="grid grid-cols-1 md:grid-cols-12 gap-20 items-start h-full">
           <div className="md:col-span-4 h-full relative overflow-hidden">
             <img
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg/960px-Sam_Altman_speaking_at_TED_%28cropped%29.jpg"
+              src="/images/08_altman_new1.jpg"
               className="w-full h-full object-cover [object-position:center_15%]"
-              alt="Sam Altman at TED"
+              alt="Sam Altman"
               referrerPolicy="no-referrer"
-              onError={(e) => { (e.currentTarget as HTMLImageElement).src = '/images/08_altman_portrait.jpg' }}
             />
           </div>
           <div className="md:col-span-4 flex flex-col justify-center py-20 pl-6">
@@ -94,10 +93,10 @@ export const AltmanSlides = [
           </div>
           <div className="md:col-span-5 h-full relative overflow-hidden flex items-center justify-center p-10">
             <img 
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800https://images.unsplash.com/photo-1551288049-bbbda546697a?w=800&q=80q=80" 
-              className="w-full h-auto object-contain" 
-              alt="Business/Strategy Concept"  
-              referrerPolicy="no-referrer" 
+              src="/images/08_altman_new2.jpg"
+              className="w-full h-full object-cover [object-position:center_15%]"
+              alt="Sam Altman"
+              referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-swiss-red/5 mix-blend-multiply" />
           </div>

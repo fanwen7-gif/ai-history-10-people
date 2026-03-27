@@ -26,8 +26,9 @@ export const SutskeverSlides = [
             <img 
               src="/images/06_sutskever_portrait.jpg"
               alt="Sutskever"
-              className="w-full h-full object-cover [object-position:center_15%]"  
-              referrerPolicy="no-referrer" 
+              className="w-full h-full object-cover"
+              style={{ objectPosition: '80% 15%' }}
+              referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-swiss-red/10 mix-blend-multiply" />
           </div>

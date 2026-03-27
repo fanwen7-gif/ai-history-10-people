@@ -8,8 +8,8 @@ const names = [
   { en: "Demis Hassabis", zh: "德米斯·哈萨比斯", src: "/images/05_hassabis_portrait.jpg" },
   { en: "Ilya Sutskever", zh: "伊利亚·苏茨克维", src: "/images/06_sutskever_portrait.jpg" },
   { en: "Jensen Huang", zh: "黄仁勋", src: "/images/07_huang_portrait.jpg" },
-  { en: "Sam Altman", zh: "山姆·奥特曼", src: "/images/08_altman_portrait.jpg" },
-  { en: "Dario Amodei", zh: "达里奥·阿莫迪", src: "/images/09_amodei_portrait.jpg" },
+  { en: "Sam Altman", zh: "山姆·奥特曼", src: "/images/08_altman_portrait_new.jpg" },
+  { en: "Dario Amodei", zh: "达里奥·阿莫迪", src: "/images/09_amodei_portrait.jpg", objectPosition: "80% 15%" },
   { en: "Andrej Karpathy", zh: "安德烈·卡帕西", src: "/images/10_karpathy_portrait.jpg" },
 ];
 
@@ -48,7 +48,8 @@ export const CoverSlides = [
                 <img
                   src={person.src}
                   alt={person.en}
-                  className="w-full h-full object-cover [object-position:center_15%] group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  style={{ objectPosition: person.objectPosition ?? 'center 15%' }}
                   referrerPolicy="no-referrer"
                   onError={(e) => { (e.currentTarget as HTMLImageElement).src = 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&q=80' }}
                 />

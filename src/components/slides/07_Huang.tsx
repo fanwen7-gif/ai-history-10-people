@@ -78,10 +78,10 @@ export const HuangSlides = [
         <div className="grid grid-cols-1 md:grid-cols-12 gap-20 items-start h-full">
           <div className="md:col-span-5 h-full relative overflow-hidden">
             <img 
-              src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?w=800/images/07_huang_leather.jpgq=80" 
-              className="w-full h-full object-cover" 
-              alt="Jensen Huang Leather Jacket"  
-              referrerPolicy="no-referrer" 
+              src="/images/07_huang_new1.jpg"
+              className="w-full h-full object-cover [object-position:center_15%]"
+              alt="Jensen Huang"
+              referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-macaron-green/40 mix-blend-overlay" />
           </div>
@@ -110,10 +110,10 @@ export const HuangSlides = [
           </div>
           <div className="md:col-span-5 h-full relative overflow-hidden flex items-center justify-center p-10">
             <img 
-              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" 
-              className="w-full h-auto object-contain" 
-              alt="Microchip Concept"  
-              referrerPolicy="no-referrer" 
+              src="/images/07_huang_new2.jpg"
+              className="w-full h-auto object-contain"
+              alt="Jensen Huang"
+              referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-swiss-red/5 mix-blend-multiply" />
           </div>

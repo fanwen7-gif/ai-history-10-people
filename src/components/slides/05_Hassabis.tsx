@@ -59,7 +59,7 @@ export const HassabisSlides = [
         <div className="grid grid-cols-1 md:grid-cols-12 gap-20 items-start h-full">
           <div className="md:col-span-5 h-full relative overflow-hidden">
             <img 
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29_%28cropped_to_Demis_Hassabis%29.jpg/378px-PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29_%28cropped_to_Demis_Hassabis%29.jpg"
+              src="/images/05_hassabis_new.jpg"
               className="w-full h-full object-cover [object-position:center_15%]"
               alt="Hassabis Nobel Prize"
               onError={(e) => { (e.currentTarget as HTMLImageElement).src = 'https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=800&q=80' }}  
@@ -107,7 +107,7 @@ export const HassabisSlides = [
           </div>
           <div className="md:col-span-5 h-full relative overflow-hidden">
             <img
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Nobel_Prize_Medal.svg/800px-Nobel_Prize_Medal.svg.png"
+              src="/images/nobel_prize.jpg"
               className="w-full h-full object-contain p-8"
               alt="Nobel Prize"
               referrerPolicy="no-referrer"
