@@ -1,16 +1,16 @@
 import { SlideContainer } from '../SlideContainer';
 
 const names = [
-  { en: "Geoffrey Hinton", zh: "杰弗里·辛顿", src: "/images/01_hinton_portrait.jpg" },
-  { en: "Yann LeCun", zh: "扬·勒丘恩", src: "/images/02_lecun_portrait.jpg" },
-  { en: "Fei-Fei Li", zh: "李飞飞", src: "/images/03_li_portrait.jpg" },
-  { en: "Ashish Vaswani", zh: "阿希什·瓦斯瓦尼", src: "/images/04_vaswani_portrait.jpg" },
-  { en: "Demis Hassabis", zh: "德米斯·哈萨比斯", src: "/images/05_hassabis_portrait.jpg" },
-  { en: "Ilya Sutskever", zh: "伊利亚·苏茨克维", src: "/images/06_sutskever_portrait.jpg" },
-  { en: "Jensen Huang", zh: "黄仁勋", src: "/images/07_huang_portrait.jpg" },
-  { en: "Sam Altman", zh: "山姆·奥特曼", src: "/images/08_altman_portrait_new.jpg" },
-  { en: "Dario Amodei", zh: "达里奥·阿莫迪", src: "/images/09_amodei_portrait.jpg", objectPosition: "80% 15%" },
-  { en: "Andrej Karpathy", zh: "安德烈·卡帕西", src: "/images/10_karpathy_portrait.jpg" },
+  { en: "Geoffrey Hinton", zh: "杰弗里·辛顿", src: "/images/Gemini_Generated_Image_43krxv43krxv43kr.png" },
+  { en: "Yann LeCun", zh: "扬·勒丘恩", src: "/images/Gemini_Generated_Image_6jt3rj6jt3rj6jt3.png" },
+  { en: "Fei-Fei Li", zh: "李飞飞", src: "/images/Gemini_Generated_Image_7j03lf7j03lf7j03.png" },
+  { en: "Ashish Vaswani", zh: "阿希什·瓦斯瓦尼", src: "/images/Gemini_Generated_Image_8fq7rh8fq7rh8fq7.png" },
+  { en: "Demis Hassabis", zh: "德米斯·哈萨比斯", src: "/images/Gemini_Generated_Image_c34e10c34e10c34e.png" },
+  { en: "Ilya Sutskever", zh: "伊利亚·苏茨克维", src: "/images/Gemini_Generated_Image_eiac7neiac7neiac.png" },
+  { en: "Jensen Huang", zh: "黄仁勋", src: "/images/Gemini_Generated_Image_euiwx4euiwx4euiw.png" },
+  { en: "Sam Altman", zh: "山姆·奥特曼", src: "/images/Gemini_Generated_Image_qhj0gpqhj0gpqhj0.png" },
+  { en: "Dario Amodei", zh: "达里奥·阿莫迪", src: "/images/Gemini_Generated_Image_rb3gr3rb3gr3rb3g.png" },
+  { en: "Andrej Karpathy", zh: "安德烈·卡帕西", src: "/images/Gemini_Generated_Image_so3ui6so3ui6so3u.png" },
 ];
 
 export const CoverSlides = [
